@@ -1,4 +1,4 @@
-# Radio Frequency Antenna Designer (RFAD)
+# Telecom RF Antenna Design
 
 ## Overview
 
